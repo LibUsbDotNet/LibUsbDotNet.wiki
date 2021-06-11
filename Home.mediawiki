@@ -5,12 +5,13 @@
 
 libusbdotnet is a .NET library for Windows, Linux and macOS. It may work for other OS platforms like BSDs as well (not officially supported). Under Windows you can use WinUSB, libusb-win32 and libusbk as the driver. Under other platforms, it will rely on libusb-1.0.
 
-
-
 == Features ==
-
+1. Support devices using WinUSB, libusb-win32 and libusbk driver under Windows
+2. Supports unix-like operating systems like Linux and macOS using mono or .Net Core using Libusb-1.0.
+3. Common device classes allow for a single code base to support multiple drivers and platforms.
 
 == How to use libusbdotnet ==
+
 Recommended method to install the Windows driver: please use Zadig.
 
 Recommended method to install libusb-1.0 library under Linux: please use the package manager from your Linux distros. Or you can build from source.
