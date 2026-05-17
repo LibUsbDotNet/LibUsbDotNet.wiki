@@ -31,6 +31,9 @@ https://www.nuget.org/packages/LibUsbDotNet
 V2 documentation is available from Sourceforge.
 http://libusbdotnet.sourceforge.net/V2/Index.html
 
+V3 document is available from github.
+https://github.com/LibUsbDotNet/LibUsbDotNet/tree/gh-pages
+
 == Support ==
 You can raise ticket in Github if you find a bug. You are also welcome to create pull-requests or discuss enhancement ideas about the project. 
 
