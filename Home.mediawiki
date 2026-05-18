@@ -14,6 +14,8 @@ libusbdotnet is a .NET library for Windows, Linux and macOS. It may work for oth
 
 == How to use libusbdotnet ==
 
+Recommended method to install libusb-1.0 library under Windows: get libusb-1.0 Windows binary from libusb github release.
+https://github.com/libusb/libusb/releases
 Recommended method to install the supported Windows device driver: please use Zadig when needed.
 
 Recommended method to install libusb-1.0 library under Linux: please use the package manager from your Linux distros. Or you can build from source.
